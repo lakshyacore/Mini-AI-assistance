@@ -1,0 +1,11 @@
+Mini AI Assistant Project
+
+This project uses Python, Flask and Ollama.
+
+The AI model is Qwen 2.5 1.5B.
+
+The assistant includes:
+1. Calculator
+2. File Search
+3. Current Time
+4. Text Summarisation
