@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Mini AI</h2>
+                <span class="status-indicator">● Online</span>
+            </div>
+
+            <button id="new-chat-btn" class="new-chat-btn">
+                + New Chat
+            </button>
+
+            <div class="sidebar-info">
+                <p>Powered by</p>
+                <strong>Ollama + Qwen 2.5</strong>
+                <span>Running locally on your PC</span>
+            </div>
+        </aside>
+
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+
+            <header class="chat-header">
+                <div>
+                    <h1>Mini AI Assistant</h1>
+                    <p>Your personal local AI assistant</p>
+                </div>
+            </header>
+
+
+            <!-- Messages -->
+            <section id="chat-messages" class="chat-messages">
+
+                <div class="welcome-screen" id="welcome-screen">
+                    <div class="welcome-icon">✦</div>
+                    <h2>How can I help you today?</h2>
+                    <p>Ask me anything or let me use my tools to help you.</p>
+
+                    <div class="suggestions">
+                        <button class="suggestion-btn" data-message="Calculate 250 multiplied by 48">
+                            Calculate something
+                        </button>
+
+                        <button class="suggestion-btn" data-message="What is the current time in India?">
+                            Check current time
+                        </button>
+
+                        <button class="suggestion-btn" data-message="Search my workspace for AI">
+                            Search my files
+                        </button>
+
+                        <button class="suggestion-btn" data-message="Summarize this: Artificial intelligence is transforming the world through automation and innovation.">
+                            Summarize text
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Input Area -->
+            <footer class="chat-footer">
+                <form id="chat-form" class="chat-input-form">
+
+                    <textarea
+                        id="message-input"
+                        placeholder="Message Mini AI Assistant..."
+                        rows="1"
+                        required
+                    ></textarea>
+
+                    <button type="submit" id="send-btn">
+                        ➤
+                    </button>
+
+                </form>
+
+                <p class="footer-note">
+                    Mini AI Assistant runs locally using Ollama.
+                </p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

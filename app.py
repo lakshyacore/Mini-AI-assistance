@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, render_template
 import requests
 import json
 
@@ -208,8 +208,7 @@ def ask_ai(user_message):
 
 @app.route("/")
 def home():
-    return "Mini AI Assistant Backend is running!"
-
+    return render_template("index.html")
 
 @app.route("/chat", methods=["POST"])
 def chat():
